@@ -6,6 +6,8 @@ A free Claude Code skill that makes photorealistic 3D pictures and short films i
 
 *Left: the first picture. Right: the last one, after 14 rounds and 28 minutes. The only input was one sentence.*
 
+**Setup guide with both prompts from the video:** https://automatewithrobby.fyi/blog/claude-blender-real-film-skill-setup-guide.html
+
 > 🤖 **Make your first AI video today, step by step:** [Join AI Academy on Skool](https://www.skool.com/ai-academy-with-robby-6849/about)
 
 ## What you need
